@@ -1,0 +1,1021 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{73AD4387-9D13-4282-A72B-D278943D7B40}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GURPSRules</RootNamespace>
+    <AssemblyName>GURPSRules 2.1</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>283dc-logo2-3da.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>true</CodeAnalysisFailOnMissingRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>GURPSRules.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>5DEF131AAE430B8F39BE5F233BDD65BB12B84004</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>GURPSRules_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AboutBox.Designer.cs">
+      <DependentUpon>AboutBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAI.Designer.cs">
+      <DependentUpon>FormAI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAnagramas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAnagramas.Designer.cs">
+      <DependentUpon>FormAnagramas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAptidaoMagica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAptidaoMagica.Designer.cs">
+      <DependentUpon>FormAptidaoMagica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAtaqueCorpoACorpo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAtaqueCorpoACorpo.Designer.cs">
+      <DependentUpon>FormAtaqueCorpoACorpo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAtaqueDistancia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAtaqueDistancia.Designer.cs">
+      <DependentUpon>FormAtaqueDistancia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAtaqueInato.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAtaqueInato.Designer.cs">
+      <DependentUpon>FormAtaqueInato.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAudicao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAudicao.Designer.cs">
+      <DependentUpon>FormAudicao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormClarissenciencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormClarissenciencia.Designer.cs">
+      <DependentUpon>FormClarissenciencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCombateDesarmado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCombateDesarmado.Designer.cs">
+      <DependentUpon>FormCombateDesarmado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCombateDesarmado2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCombateDesarmado2.Designer.cs">
+      <DependentUpon>FormCombateDesarmado2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormConstituicao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConstituicao.Designer.cs">
+      <DependentUpon>FormConstituicao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormControleMente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormControleMente.Designer.cs">
+      <DependentUpon>FormControleMente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCrescimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCrescimento.Designer.cs">
+      <DependentUpon>FormCrescimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDefesasAtivas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDefesasAtivas.Designer.cs">
+      <DependentUpon>FormDefesasAtivas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDeficienciaFisica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDeficienciaFisica.Designer.cs">
+      <DependentUpon>FormDeficienciaFisica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDependencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDependencia.Designer.cs">
+      <DependentUpon>FormDependencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDeslocamentoQuantico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDeslocamentoQuantico.Designer.cs">
+      <DependentUpon>FormDeslocamentoQuantico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDanoEstrutural.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDanoEstrutural.Designer.cs">
+      <DependentUpon>FormDanoEstrutural.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDobra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDobra.Designer.cs">
+      <DependentUpon>FormDobra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDorCronica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDorCronica.Designer.cs">
+      <DependentUpon>FormDorCronica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEncolhimento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEncolhimento.Designer.cs">
+      <DependentUpon>FormEncolhimento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEsforco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEsforco.Designer.cs">
+      <DependentUpon>FormEsforco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEspingarda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEspingarda.Designer.cs">
+      <DependentUpon>FormEspingarda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormFogoContinuo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFogoContinuo.Designer.cs">
+      <DependentUpon>FormFogoContinuo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLimitacoes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLimitacoes.Designer.cs">
+      <DependentUpon>FormLimitacoes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMagiaSintatica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMagiaSintatica.Designer.cs">
+      <DependentUpon>FormMagiaSintatica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMetamorfose.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMetamorfose.Designer.cs">
+      <DependentUpon>FormMetamorfose.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMundos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMundos.Designer.cs">
+      <DependentUpon>FormMundos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGeradorMundos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGeradorMundos.Designer.cs">
+      <DependentUpon>FormGeradorMundos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormNPCsAleatorios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormNPCsAleatorios.Designer.cs">
+      <DependentUpon>FormNPCsAleatorios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPanico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPanico.Designer.cs">
+      <DependentUpon>FormPanico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormParacronica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormParacronica.Designer.cs">
+      <DependentUpon>FormParacronica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPontosVida.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPontosVida.Designer.cs">
+      <DependentUpon>FormPontosVida.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProjecao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProjecao.Designer.cs">
+      <DependentUpon>FormProjecao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPV.Designer.cs">
+      <DependentUpon>FormPV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormQueda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormQueda.Designer.cs">
+      <DependentUpon>FormQueda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReacaoResultados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReacaoResultados.Designer.cs">
+      <DependentUpon>FormReacaoResultados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTelecineseMB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTelecineseMB.Designer.cs">
+      <DependentUpon>FormTelecineseMB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormToleranciaTemperatura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormToleranciaTemperatura.Designer.cs">
+      <DependentUpon>FormToleranciaTemperatura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRDCoberturas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRDCoberturas.Designer.cs">
+      <DependentUpon>FormRDCoberturas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRedutorCarga.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRedutorCarga.Designer.cs">
+      <DependentUpon>FormRedutorCarga.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReguaVelocidadeDistancia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReguaVelocidadeDistancia.Designer.cs">
+      <DependentUpon>FormReguaVelocidadeDistancia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRiquezaStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRiquezaStatus.Designer.cs">
+      <DependentUpon>FormRiquezaStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSomadorAtributos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSomadorAtributos.Designer.cs">
+      <DependentUpon>FormSomadorAtributos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSucessoFalha.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSucessoFalha.Designer.cs">
+      <DependentUpon>FormSucessoFalha.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTabelas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTabelas.designer.cs">
+      <DependentUpon>FormTabelas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAliados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAliados.Designer.cs">
+      <DependentUpon>FormAliados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAmpliacoes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAmpliacoes.Designer.cs">
+      <DependentUpon>FormAmpliacoes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormArremesso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormArremesso.Designer.cs">
+      <DependentUpon>FormArremesso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAtaque.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAtaque.Designer.cs">
+      <DependentUpon>FormAtaque.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAtribulacao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAtribulacao.Designer.cs">
+      <DependentUpon>FormAtribulacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCaminhada.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCaminhada.Designer.cs">
+      <DependentUpon>FormCaminhada.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormColisao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormColisao.Designer.cs">
+      <DependentUpon>FormColisao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormContato.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormContato.Designer.cs">
+      <DependentUpon>FormContato.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDemolicao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDemolicao.Designer.cs">
+      <DependentUpon>FormDemolicao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDependentes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDependentes.Designer.cs">
+      <DependentUpon>FormDependentes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEquipamentos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEquipamentos.Designer.cs">
+      <DependentUpon>FormEquipamentos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEscavacao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEscavacao.Designer.cs">
+      <DependentUpon>FormEscavacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormExplosoes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormExplosoes.Designer.cs">
+      <DependentUpon>FormExplosoes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormFadiga.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFadiga.Designer.cs">
+      <DependentUpon>FormFadiga.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormFulminante.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFulminante.Designer.cs">
+      <DependentUpon>FormFulminante.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGemasEnergia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGemasEnergia.Designer.cs">
+      <DependentUpon>FormGemasEnergia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormHexmap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormHexmap.Designer.cs">
+      <DependentUpon>FormHexmap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormIniciativa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormIniciativa.Designer.cs">
+      <DependentUpon>FormIniciativa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormInimigos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormInimigos.Designer.cs">
+      <DependentUpon>FormInimigos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormItensMagicos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormItensMagicos.Designer.cs">
+      <DependentUpon>FormItensMagicos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMagiaCerimonial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMagiaCerimonial.Designer.cs">
+      <DependentUpon>FormMagiaCerimonial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMapaCorporal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMapaCorporal.Designer.cs">
+      <DependentUpon>FormMapaCorporal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMensagens.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMensagens.Designer.cs">
+      <DependentUpon>FormMensagens.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPontosImpacto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPontosImpacto.Designer.cs">
+      <DependentUpon>FormPontosImpacto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPatrono.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPatrono.Designer.cs">
+      <DependentUpon>FormPatrono.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPosturas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPosturas.Designer.cs">
+      <DependentUpon>FormPosturas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPrincipal.Designer.cs">
+      <DependentUpon>FormPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPVObjetos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPVObjetos.Designer.cs">
+      <DependentUpon>FormPVObjetos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormQueimadura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormQueimadura.Designer.cs">
+      <DependentUpon>FormQueimadura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReacao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReacao.Designer.cs">
+      <DependentUpon>FormReacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReputacao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReputacao.Designer.cs">
+      <DependentUpon>FormReputacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSalto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSalto.Designer.cs">
+      <DependentUpon>FormSalto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSocorros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSocorros.Designer.cs">
+      <DependentUpon>FormSocorros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVelocidadeBasica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVelocidadeBasica.Designer.cs">
+      <DependentUpon>FormVelocidadeBasica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVerde.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVerde.Designer.cs">
+      <DependentUpon>FormVerde.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVicios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVicios.Designer.cs">
+      <DependentUpon>FormVicios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVoo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVoo.Designer.cs">
+      <DependentUpon>FormVoo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gurps.cs" />
+    <Compile Include="Managers\DynamicButtonBuilder.cs" />
+    <Compile Include="Managers\ImageLoader.cs" />
+    <Compile Include="Managers\IniFileManager.cs" />
+    <Compile Include="Managers\SoundManager.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Utils\FormLauncher.cs" />
+    <EmbeddedResource Include="AboutBox.resx">
+      <DependentUpon>AboutBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAnagramas.resx">
+      <DependentUpon>FormAnagramas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAptidaoMagica.resx">
+      <DependentUpon>FormAptidaoMagica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAtaqueCorpoACorpo.resx">
+      <DependentUpon>FormAtaqueCorpoACorpo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAtaqueDistancia.resx">
+      <DependentUpon>FormAtaqueDistancia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAtaqueInato.resx">
+      <DependentUpon>FormAtaqueInato.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAudicao.resx">
+      <DependentUpon>FormAudicao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormClarissenciencia.resx">
+      <DependentUpon>FormClarissenciencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCombateDesarmado.resx">
+      <DependentUpon>FormCombateDesarmado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCombateDesarmado2.resx">
+      <DependentUpon>FormCombateDesarmado2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConstituicao.resx">
+      <DependentUpon>FormConstituicao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormControleMente.resx">
+      <DependentUpon>FormControleMente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCrescimento.resx">
+      <DependentUpon>FormCrescimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDanoEstrutural.resx">
+      <DependentUpon>FormDanoEstrutural.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDefesasAtivas.resx">
+      <DependentUpon>FormDefesasAtivas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDeficienciaFisica.resx">
+      <DependentUpon>FormDeficienciaFisica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDependencia.resx">
+      <DependentUpon>FormDependencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDeslocamentoQuantico.resx">
+      <DependentUpon>FormDeslocamentoQuantico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDobra.resx">
+      <DependentUpon>FormDobra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDorCronica.resx">
+      <DependentUpon>FormDorCronica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEncolhimento.resx">
+      <DependentUpon>FormEncolhimento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEsforco.resx">
+      <DependentUpon>FormEsforco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEspingarda.resx">
+      <DependentUpon>FormEspingarda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFogoContinuo.resx">
+      <DependentUpon>FormFogoContinuo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLimitacoes.resx">
+      <DependentUpon>FormLimitacoes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMagiaSintatica.resx">
+      <DependentUpon>FormMagiaSintatica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMetamorfose.resx">
+      <DependentUpon>FormMetamorfose.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMundos.resx">
+      <DependentUpon>FormMundos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGeradorMundos.resx">
+      <DependentUpon>FormGeradorMundos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormNPCsAleatorios.resx">
+      <DependentUpon>FormNPCsAleatorios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPanico.resx">
+      <DependentUpon>FormPanico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormParacronica.resx">
+      <DependentUpon>FormParacronica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPontosVida.resx">
+      <DependentUpon>FormPontosVida.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPrincipal.resx">
+      <DependentUpon>FormPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProjecao.resx">
+      <DependentUpon>FormProjecao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPV.resx">
+      <DependentUpon>FormPV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormQueda.resx">
+      <DependentUpon>FormQueda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReacaoResultados.resx">
+      <DependentUpon>FormReacaoResultados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTelecineseMB.resx">
+      <DependentUpon>FormTelecineseMB.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormToleranciaTemperatura.resx">
+      <DependentUpon>FormToleranciaTemperatura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRDCoberturas.resx">
+      <DependentUpon>FormRDCoberturas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRedutorCarga.resx">
+      <DependentUpon>FormRedutorCarga.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReguaVelocidadeDistancia.resx">
+      <DependentUpon>FormReguaVelocidadeDistancia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRiquezaStatus.resx">
+      <DependentUpon>FormRiquezaStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSomadorAtributos.resx">
+      <DependentUpon>FormSomadorAtributos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSucessoFalha.resx">
+      <DependentUpon>FormSucessoFalha.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTabelas.resx">
+      <DependentUpon>FormTabelas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAliados.resx">
+      <DependentUpon>FormAliados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAmpliacoes.resx">
+      <DependentUpon>FormAmpliacoes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormArremesso.resx">
+      <DependentUpon>FormArremesso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAtaque.resx">
+      <DependentUpon>FormAtaque.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAtribulacao.resx">
+      <DependentUpon>FormAtribulacao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCaminhada.resx">
+      <DependentUpon>FormCaminhada.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormColisao.resx">
+      <DependentUpon>FormColisao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormContato.resx">
+      <DependentUpon>FormContato.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDemolicao.resx">
+      <DependentUpon>FormDemolicao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDependentes.resx">
+      <DependentUpon>FormDependentes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEquipamentos.resx">
+      <DependentUpon>FormEquipamentos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEscavacao.resx">
+      <DependentUpon>FormEscavacao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormExplosoes.resx">
+      <DependentUpon>FormExplosoes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFadiga.resx">
+      <DependentUpon>FormFadiga.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFulminante.resx">
+      <DependentUpon>FormFulminante.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGemasEnergia.resx">
+      <DependentUpon>FormGemasEnergia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormHexmap.resx">
+      <DependentUpon>FormHexmap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormIniciativa.resx">
+      <DependentUpon>FormIniciativa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormInimigos.resx">
+      <DependentUpon>FormInimigos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormItensMagicos.resx">
+      <DependentUpon>FormItensMagicos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMagiaCerimonial.resx">
+      <DependentUpon>FormMagiaCerimonial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMapaCorporal.resx">
+      <DependentUpon>FormMapaCorporal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMensagens.resx">
+      <DependentUpon>FormMensagens.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPontosImpacto.resx">
+      <DependentUpon>FormPontosImpacto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPatrono.resx">
+      <DependentUpon>FormPatrono.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPosturas.resx">
+      <DependentUpon>FormPosturas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPVObjetos.resx">
+      <DependentUpon>FormPVObjetos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormQueimadura.resx">
+      <DependentUpon>FormQueimadura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReacao.resx">
+      <DependentUpon>FormReacao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReputacao.resx">
+      <DependentUpon>FormReputacao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSalto.resx">
+      <DependentUpon>FormSalto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSocorros.resx">
+      <DependentUpon>FormSocorros.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVelocidadeBasica.resx">
+      <DependentUpon>FormVelocidadeBasica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVerde.resx">
+      <DependentUpon>FormVerde.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVicios.resx">
+      <DependentUpon>FormVicios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVoo.resx">
+      <DependentUpon>FormVoo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.config" />
+    <None Include="app.manifest" />
+    <None Include="GURPSRules_TemporaryKey.pfx" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="283dc-logo2-3da.ico" />
+    <Content Include="Resources\283dc-logo2-3da.ico" />
+    <Content Include="Resources\ampulheta.ico" />
+    <Content Include="Resources\book-and-dice.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxWMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="MediaPlayer">
+      <Guid>{22D6F304-B0F6-11D0-94AB-0080C74C7E95}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>7</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="WMPDXMLib">
+      <Guid>{73F0DD5C-D071-46B6-A8BF-897C84EAAC49}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="WMPLauncher">
+      <Guid>{5CB42160-CD7C-4806-9367-1C4A65153F4A}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0,Profile=Client">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 Client Profile %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="EPPlus">
+      <Version>6.2.8</Version>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Report.Viewer">
+      <Version>11.0.0</Version>
+    </PackageReference>
+    <PackageReference Include="Microsoft.ReportViewer.Common">
+      <Version>10.0.40219.1</Version>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json">
+      <Version>13.0.3</Version>
+    </PackageReference>
+    <PackageReference Include="System.Net.Http" Version="4.3.4" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
