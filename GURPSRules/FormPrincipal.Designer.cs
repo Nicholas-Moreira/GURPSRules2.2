@@ -131,6 +131,7 @@
             this.golpesFulminantesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.partesDoCorpoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.posturasEPartesDoCorpoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.primeirosSocorrosToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
             this.réguaVelocidadeXDistânciaParaAtaquesÀDistânciaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -923,6 +924,7 @@
             this.golpesFulminantesToolStripMenuItem,
             this.partesDoCorpoToolStripMenuItem,
             this.posturasEPartesDoCorpoToolStripMenuItem,
+            this.tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem,
             this.primeirosSocorrosToolStripMenuItem1,
             this.toolStripSeparator3,
             this.réguaVelocidadeXDistânciaParaAtaquesÀDistânciaToolStripMenuItem,
@@ -936,42 +938,42 @@
             // iniciativaToolStripMenuItem
             // 
             this.iniciativaToolStripMenuItem.Name = "iniciativaToolStripMenuItem";
-            this.iniciativaToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.iniciativaToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.iniciativaToolStripMenuItem.Text = "Analisador de Iniciativa (Control+I)";
             this.iniciativaToolStripMenuItem.Click += new System.EventHandler(this.iniciativaToolStripMenuItem_Click);
             // 
             // modificadoresParaAtaquesCorpoACorpoToolStripMenuItem
             // 
             this.modificadoresParaAtaquesCorpoACorpoToolStripMenuItem.Name = "modificadoresParaAtaquesCorpoACorpoToolStripMenuItem";
-            this.modificadoresParaAtaquesCorpoACorpoToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.modificadoresParaAtaquesCorpoACorpoToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.modificadoresParaAtaquesCorpoACorpoToolStripMenuItem.Text = "Modificadores para Ataques Corpo a Corpo (Control+C)";
             this.modificadoresParaAtaquesCorpoACorpoToolStripMenuItem.Click += new System.EventHandler(this.modificadoresParaAtaquesCorpoACorpoToolStripMenuItem_Click);
             // 
             // modificadoresParaAtaqueADistânciaToolStripMenuItem
             // 
             this.modificadoresParaAtaqueADistânciaToolStripMenuItem.Name = "modificadoresParaAtaqueADistânciaToolStripMenuItem";
-            this.modificadoresParaAtaqueADistânciaToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.modificadoresParaAtaqueADistânciaToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.modificadoresParaAtaqueADistânciaToolStripMenuItem.Text = "Modificadores para Ataque a Distância (Control+A)";
             this.modificadoresParaAtaqueADistânciaToolStripMenuItem.Click += new System.EventHandler(this.modificadoresParaAtaqueADistânciaToolStripMenuItem_Click);
             // 
             // modificadorParaDefesaToolStripMenuItem
             // 
             this.modificadorParaDefesaToolStripMenuItem.Name = "modificadorParaDefesaToolStripMenuItem";
-            this.modificadorParaDefesaToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.modificadorParaDefesaToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.modificadorParaDefesaToolStripMenuItem.Text = "Modificadores para Defesas Ativas (Control+D)";
             this.modificadorParaDefesaToolStripMenuItem.Click += new System.EventHandler(this.modificadorParaDefesaToolStripMenuItem_Click);
             // 
             // combateDesarmadoToolStripMenuItem
             // 
             this.combateDesarmadoToolStripMenuItem.Name = "combateDesarmadoToolStripMenuItem";
-            this.combateDesarmadoToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.combateDesarmadoToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.combateDesarmadoToolStripMenuItem.Text = "Técnicas e Danos para Combate Desarmado (Control+E)";
             this.combateDesarmadoToolStripMenuItem.Click += new System.EventHandler(this.combateDesarmadoToolStripMenuItem_Click);
             // 
             // toolStripSeparator15
             // 
             this.toolStripSeparator15.Name = "toolStripSeparator15";
-            this.toolStripSeparator15.Size = new System.Drawing.Size(380, 6);
+            this.toolStripSeparator15.Size = new System.Drawing.Size(430, 6);
             // 
             // danoEAtribulaçãoToolStripMenuItem
             // 
@@ -990,7 +992,7 @@
             this.toolStripSeparator7,
             this.calculadoraDeDemoliçãoToolStripMenuItem});
             this.danoEAtribulaçãoToolStripMenuItem.Name = "danoEAtribulaçãoToolStripMenuItem";
-            this.danoEAtribulaçãoToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.danoEAtribulaçãoToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.danoEAtribulaçãoToolStripMenuItem.Text = "Dano";
             // 
             // danoPorQueimaduraToolStripMenuItem
@@ -1083,64 +1085,71 @@
             // toolStripSeparator5
             // 
             this.toolStripSeparator5.Name = "toolStripSeparator5";
-            this.toolStripSeparator5.Size = new System.Drawing.Size(380, 6);
+            this.toolStripSeparator5.Size = new System.Drawing.Size(430, 6);
             // 
             // golpesFulminantesToolStripMenuItem
             // 
             this.golpesFulminantesToolStripMenuItem.Name = "golpesFulminantesToolStripMenuItem";
-            this.golpesFulminantesToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.golpesFulminantesToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.golpesFulminantesToolStripMenuItem.Text = "Tabelas de Sucessos Decisivos e Falhas Críticas (Control+F)";
             this.golpesFulminantesToolStripMenuItem.Click += new System.EventHandler(this.golpesFulminantesToolStripMenuItem_Click);
             // 
             // partesDoCorpoToolStripMenuItem
             // 
             this.partesDoCorpoToolStripMenuItem.Name = "partesDoCorpoToolStripMenuItem";
-            this.partesDoCorpoToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.partesDoCorpoToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.partesDoCorpoToolStripMenuItem.Text = "Tabelas de Pontos de Impacto";
             this.partesDoCorpoToolStripMenuItem.Click += new System.EventHandler(this.partesDoCorpoToolStripMenuItem_Click);
             // 
             // posturasEPartesDoCorpoToolStripMenuItem
             // 
             this.posturasEPartesDoCorpoToolStripMenuItem.Name = "posturasEPartesDoCorpoToolStripMenuItem";
-            this.posturasEPartesDoCorpoToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.posturasEPartesDoCorpoToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.posturasEPartesDoCorpoToolStripMenuItem.Text = "Tabelas de Posturas x Ataques e Defesas";
             this.posturasEPartesDoCorpoToolStripMenuItem.Click += new System.EventHandler(this.posturasEPartesDoCorpoToolStripMenuItem_Click);
+            // 
+            // tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem
+            // 
+            this.tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem.Name = "tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem";
+            this.tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
+            this.tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem.Text = "Tabelas de Sucessos Decisivos, Falhas Críticas e Ferimentos Especiais";
+            this.tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem.Click += new System.EventHandler(this.tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem_Click);
             // 
             // primeirosSocorrosToolStripMenuItem1
             // 
             this.primeirosSocorrosToolStripMenuItem1.Name = "primeirosSocorrosToolStripMenuItem1";
-            this.primeirosSocorrosToolStripMenuItem1.Size = new System.Drawing.Size(383, 22);
+            this.primeirosSocorrosToolStripMenuItem1.Size = new System.Drawing.Size(433, 22);
             this.primeirosSocorrosToolStripMenuItem1.Text = "Primeiros Socorros por NT";
             this.primeirosSocorrosToolStripMenuItem1.Click += new System.EventHandler(this.primeirosSocorrosToolStripMenuItem1_Click);
             // 
             // toolStripSeparator3
             // 
             this.toolStripSeparator3.Name = "toolStripSeparator3";
-            this.toolStripSeparator3.Size = new System.Drawing.Size(380, 6);
+            this.toolStripSeparator3.Size = new System.Drawing.Size(430, 6);
             // 
             // réguaVelocidadeXDistânciaParaAtaquesÀDistânciaToolStripMenuItem
             // 
             this.réguaVelocidadeXDistânciaParaAtaquesÀDistânciaToolStripMenuItem.Name = "réguaVelocidadeXDistânciaParaAtaquesÀDistânciaToolStripMenuItem";
-            this.réguaVelocidadeXDistânciaParaAtaquesÀDistânciaToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.réguaVelocidadeXDistânciaParaAtaquesÀDistânciaToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.réguaVelocidadeXDistânciaParaAtaquesÀDistânciaToolStripMenuItem.Text = "Régua Tamanho x Velocidade x Distância";
             this.réguaVelocidadeXDistânciaParaAtaquesÀDistânciaToolStripMenuItem.Click += new System.EventHandler(this.réguaVelocidadeXDistânciaParaAtaquesÀDistânciaToolStripMenuItem_Click);
             // 
             // pontosDeVidaToolStripMenuItem
             // 
             this.pontosDeVidaToolStripMenuItem.Name = "pontosDeVidaToolStripMenuItem";
-            this.pontosDeVidaToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.pontosDeVidaToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.pontosDeVidaToolStripMenuItem.Text = "Explicação dos Pontos de Vida";
             this.pontosDeVidaToolStripMenuItem.Click += new System.EventHandler(this.pontosDeVidaToolStripMenuItem_Click);
             // 
             // toolStripSeparator11
             // 
             this.toolStripSeparator11.Name = "toolStripSeparator11";
-            this.toolStripSeparator11.Size = new System.Drawing.Size(380, 6);
+            this.toolStripSeparator11.Size = new System.Drawing.Size(430, 6);
             // 
             // roladorDeDadosToolStripMenuItem
             // 
             this.roladorDeDadosToolStripMenuItem.Name = "roladorDeDadosToolStripMenuItem";
-            this.roladorDeDadosToolStripMenuItem.Size = new System.Drawing.Size(383, 22);
+            this.roladorDeDadosToolStripMenuItem.Size = new System.Drawing.Size(433, 22);
             this.roladorDeDadosToolStripMenuItem.Text = "Rolador de Dados";
             this.roladorDeDadosToolStripMenuItem.Click += new System.EventHandler(this.roladorDeDadosToolStripMenuItem_Click);
             // 
@@ -1553,6 +1562,7 @@
         private System.Windows.Forms.Label lblDescMilhas;
         private System.Windows.Forms.ToolStripMenuItem audiçãoToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem combateDesarmadoToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem;
     }
 }
 

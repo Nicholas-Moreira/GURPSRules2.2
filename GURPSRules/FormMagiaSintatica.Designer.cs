@@ -28,6 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panel1 = new System.Windows.Forms.Panel();
             this.tbxSinonimos = new System.Windows.Forms.TextBox();
             this.label59 = new System.Windows.Forms.Label();
@@ -141,35 +144,9 @@
             this.label25 = new System.Windows.Forms.Label();
             this.cbxDadosCura = new System.Windows.Forms.ComboBox();
             this.tabPage2 = new System.Windows.Forms.TabPage();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.label46 = new System.Windows.Forms.Label();
-            this.label42 = new System.Windows.Forms.Label();
-            this.label41 = new System.Windows.Forms.Label();
-            this.lblFamiliaridade = new System.Windows.Forms.Label();
-            this.label24 = new System.Windows.Forms.Label();
-            this.label52 = new System.Windows.Forms.Label();
-            this.lblPeso = new System.Windows.Forms.Label();
-            this.label50 = new System.Windows.Forms.Label();
-            this.lblConstituintes = new System.Windows.Forms.Label();
-            this.label48 = new System.Windows.Forms.Label();
-            this.lblMultiplosAlvos = new System.Windows.Forms.Label();
-            this.label44 = new System.Windows.Forms.Label();
-            this.lblMargemAtributos = new System.Windows.Forms.Label();
-            this.label45 = new System.Windows.Forms.Label();
-            this.lblMargemCura = new System.Windows.Forms.Label();
-            this.label43 = new System.Windows.Forms.Label();
-            this.lblMargemDano = new System.Windows.Forms.Label();
-            this.label27 = new System.Windows.Forms.Label();
-            this.lblDuracaoMax = new System.Windows.Forms.Label();
-            this.label14 = new System.Windows.Forms.Label();
-            this.label11 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
-            this.lblAreaMax = new System.Windows.Forms.Label();
-            this.lblDistanciaTemporalMax = new System.Windows.Forms.Label();
-            this.lblDistanciaMax = new System.Windows.Forms.Label();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
+            this.dgvCaotica = new System.Windows.Forms.DataGridView();
+            this.label61 = new System.Windows.Forms.Label();
+            this.label60 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
             this.nudMargem = new System.Windows.Forms.NumericUpDown();
             this.label5 = new System.Windows.Forms.Label();
@@ -208,7 +185,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.nudAtributo)).BeginInit();
             this.groupBox7.SuspendLayout();
             this.tabPage2.SuspendLayout();
-            this.panel4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvCaotica)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudMargem)).BeginInit();
             this.pnResultado.SuspendLayout();
             this.panel6.SuspendLayout();
@@ -546,6 +523,7 @@
             // 
             this.ckInstantaneo.AutoSize = true;
             this.ckInstantaneo.Enabled = false;
+            this.ckInstantaneo.ForeColor = System.Drawing.Color.DarkRed;
             this.ckInstantaneo.Location = new System.Drawing.Point(9, 42);
             this.ckInstantaneo.Name = "ckInstantaneo";
             this.ckInstantaneo.Size = new System.Drawing.Size(111, 17);
@@ -1124,6 +1102,7 @@
             // ckInfo
             // 
             this.ckInfo.AutoSize = true;
+            this.ckInfo.ForeColor = System.Drawing.Color.DarkRed;
             this.ckInfo.Location = new System.Drawing.Point(6, 45);
             this.ckInfo.Name = "ckInfo";
             this.ckInfo.Size = new System.Drawing.Size(124, 17);
@@ -1564,7 +1543,9 @@
             // tabPage2
             // 
             this.tabPage2.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.tabPage2.Controls.Add(this.panel4);
+            this.tabPage2.Controls.Add(this.dgvCaotica);
+            this.tabPage2.Controls.Add(this.label61);
+            this.tabPage2.Controls.Add(this.label60);
             this.tabPage2.Controls.Add(this.label6);
             this.tabPage2.Controls.Add(this.nudMargem);
             this.tabPage2.Location = new System.Drawing.Point(4, 22);
@@ -1574,311 +1555,60 @@
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Text = "Magia Caótica (por margem de sucesso)";
             // 
-            // panel4
+            // dgvCaotica
             // 
-            this.panel4.BackColor = System.Drawing.SystemColors.Control;
-            this.panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel4.Controls.Add(this.label46);
-            this.panel4.Controls.Add(this.label42);
-            this.panel4.Controls.Add(this.label41);
-            this.panel4.Controls.Add(this.lblFamiliaridade);
-            this.panel4.Controls.Add(this.label24);
-            this.panel4.Controls.Add(this.label52);
-            this.panel4.Controls.Add(this.lblPeso);
-            this.panel4.Controls.Add(this.label50);
-            this.panel4.Controls.Add(this.lblConstituintes);
-            this.panel4.Controls.Add(this.label48);
-            this.panel4.Controls.Add(this.lblMultiplosAlvos);
-            this.panel4.Controls.Add(this.label44);
-            this.panel4.Controls.Add(this.lblMargemAtributos);
-            this.panel4.Controls.Add(this.label45);
-            this.panel4.Controls.Add(this.lblMargemCura);
-            this.panel4.Controls.Add(this.label43);
-            this.panel4.Controls.Add(this.lblMargemDano);
-            this.panel4.Controls.Add(this.label27);
-            this.panel4.Controls.Add(this.lblDuracaoMax);
-            this.panel4.Controls.Add(this.label14);
-            this.panel4.Controls.Add(this.label11);
-            this.panel4.Controls.Add(this.label10);
-            this.panel4.Controls.Add(this.lblAreaMax);
-            this.panel4.Controls.Add(this.lblDistanciaTemporalMax);
-            this.panel4.Controls.Add(this.lblDistanciaMax);
-            this.panel4.Controls.Add(this.label9);
-            this.panel4.Controls.Add(this.label8);
-            this.panel4.Controls.Add(this.label7);
-            this.panel4.Location = new System.Drawing.Point(6, 32);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(914, 319);
-            this.panel4.TabIndex = 2;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvCaotica.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvCaotica.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvCaotica.DefaultCellStyle = dataGridViewCellStyle2;
+            this.dgvCaotica.GridColor = System.Drawing.SystemColors.ActiveCaption;
+            this.dgvCaotica.Location = new System.Drawing.Point(6, 32);
+            this.dgvCaotica.Name = "dgvCaotica";
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvCaotica.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            this.dgvCaotica.Size = new System.Drawing.Size(914, 318);
+            this.dgvCaotica.TabIndex = 5;
             // 
-            // label46
+            // label61
             // 
-            this.label46.AutoSize = true;
-            this.label46.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label46.Location = new System.Drawing.Point(538, 206);
-            this.label46.Name = "label46";
-            this.label46.Size = new System.Drawing.Size(347, 13);
-            this.label46.TabIndex = 34;
-            this.label46.Text = "Obs.: Atributos, características secundárias, vantagens e desvantagens";
+            this.label61.AutoSize = true;
+            this.label61.ForeColor = System.Drawing.Color.White;
+            this.label61.Location = new System.Drawing.Point(295, 8);
+            this.label61.Name = "label61";
+            this.label61.Size = new System.Drawing.Size(436, 13);
+            this.label61.TabIndex = 4;
+            this.label61.Text = "A margem de sucesso da operação será sempre o menor sucesso dentre todas as rolag" +
+    "ens";
             // 
-            // label42
+            // label60
             // 
-            this.label42.AutoSize = true;
-            this.label42.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label42.Location = new System.Drawing.Point(538, 178);
-            this.label42.Name = "label42";
-            this.label42.Size = new System.Drawing.Size(319, 13);
-            this.label42.TabIndex = 33;
-            this.label42.Text = "Obs.: Efeitos telecinéticos, teleporte, transmutação de matéria, etc";
-            // 
-            // label41
-            // 
-            this.label41.AutoSize = true;
-            this.label41.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label41.Location = new System.Drawing.Point(538, 262);
-            this.label41.Name = "label41";
-            this.label41.Size = new System.Drawing.Size(245, 13);
-            this.label41.TabIndex = 32;
-            this.label41.Text = "Obs.: Apenas para efeitos mais complexos ou sutis";
-            // 
-            // lblFamiliaridade
-            // 
-            this.lblFamiliaridade.AutoSize = true;
-            this.lblFamiliaridade.Location = new System.Drawing.Point(157, 290);
-            this.lblFamiliaridade.Name = "lblFamiliaridade";
-            this.lblFamiliaridade.Size = new System.Drawing.Size(13, 13);
-            this.lblFamiliaridade.TabIndex = 30;
-            this.lblFamiliaridade.Text = "0";
-            // 
-            // label24
-            // 
-            this.label24.AutoSize = true;
-            this.label24.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label24.Location = new System.Drawing.Point(538, 290);
-            this.label24.Name = "label24";
-            this.label24.Size = new System.Drawing.Size(199, 13);
-            this.label24.TabIndex = 31;
-            this.label24.Text = "Obs.: Apenas para efeitos de informação";
-            // 
-            // label52
-            // 
-            this.label52.AutoSize = true;
-            this.label52.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label52.Location = new System.Drawing.Point(12, 290);
-            this.label52.Name = "label52";
-            this.label52.Size = new System.Drawing.Size(85, 13);
-            this.label52.TabIndex = 29;
-            this.label52.Text = "Familiaridade:";
-            // 
-            // lblPeso
-            // 
-            this.lblPeso.AutoSize = true;
-            this.lblPeso.Location = new System.Drawing.Point(157, 178);
-            this.lblPeso.Name = "lblPeso";
-            this.lblPeso.Size = new System.Drawing.Size(13, 13);
-            this.lblPeso.TabIndex = 27;
-            this.lblPeso.Text = "0";
-            // 
-            // label50
-            // 
-            this.label50.AutoSize = true;
-            this.label50.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label50.Location = new System.Drawing.Point(12, 178);
-            this.label50.Name = "label50";
-            this.label50.Size = new System.Drawing.Size(84, 13);
-            this.label50.TabIndex = 26;
-            this.label50.Text = "Peso máximo:";
-            // 
-            // lblConstituintes
-            // 
-            this.lblConstituintes.AutoSize = true;
-            this.lblConstituintes.Location = new System.Drawing.Point(157, 262);
-            this.lblConstituintes.Name = "lblConstituintes";
-            this.lblConstituintes.Size = new System.Drawing.Size(13, 13);
-            this.lblConstituintes.TabIndex = 24;
-            this.lblConstituintes.Text = "0";
-            // 
-            // label48
-            // 
-            this.label48.AutoSize = true;
-            this.label48.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label48.Location = new System.Drawing.Point(12, 262);
-            this.label48.Name = "label48";
-            this.label48.Size = new System.Drawing.Size(137, 13);
-            this.label48.TabIndex = 23;
-            this.label48.Text = "Múltiplos constituintes:";
-            // 
-            // lblMultiplosAlvos
-            // 
-            this.lblMultiplosAlvos.AutoSize = true;
-            this.lblMultiplosAlvos.Location = new System.Drawing.Point(157, 234);
-            this.lblMultiplosAlvos.Name = "lblMultiplosAlvos";
-            this.lblMultiplosAlvos.Size = new System.Drawing.Size(13, 13);
-            this.lblMultiplosAlvos.TabIndex = 21;
-            this.lblMultiplosAlvos.Text = "0";
-            // 
-            // label44
-            // 
-            this.label44.AutoSize = true;
-            this.label44.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label44.Location = new System.Drawing.Point(12, 234);
-            this.label44.Name = "label44";
-            this.label44.Size = new System.Drawing.Size(95, 13);
-            this.label44.TabIndex = 20;
-            this.label44.Text = "Múltiplos alvos:";
-            // 
-            // lblMargemAtributos
-            // 
-            this.lblMargemAtributos.AutoSize = true;
-            this.lblMargemAtributos.Location = new System.Drawing.Point(157, 206);
-            this.lblMargemAtributos.Name = "lblMargemAtributos";
-            this.lblMargemAtributos.Size = new System.Drawing.Size(13, 13);
-            this.lblMargemAtributos.TabIndex = 19;
-            this.lblMargemAtributos.Text = "0";
-            // 
-            // label45
-            // 
-            this.label45.AutoSize = true;
-            this.label45.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label45.Location = new System.Drawing.Point(12, 206);
-            this.label45.Name = "label45";
-            this.label45.Size = new System.Drawing.Size(144, 13);
-            this.label45.TabIndex = 18;
-            this.label45.Text = "Concessão de atributos:";
-            // 
-            // lblMargemCura
-            // 
-            this.lblMargemCura.AutoSize = true;
-            this.lblMargemCura.Location = new System.Drawing.Point(157, 150);
-            this.lblMargemCura.Name = "lblMargemCura";
-            this.lblMargemCura.Size = new System.Drawing.Size(13, 13);
-            this.lblMargemCura.TabIndex = 16;
-            this.lblMargemCura.Text = "0";
-            // 
-            // label43
-            // 
-            this.label43.AutoSize = true;
-            this.label43.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label43.Location = new System.Drawing.Point(12, 150);
-            this.label43.Name = "label43";
-            this.label43.Size = new System.Drawing.Size(82, 13);
-            this.label43.TabIndex = 15;
-            this.label43.Text = "Cura máxima:";
-            // 
-            // lblMargemDano
-            // 
-            this.lblMargemDano.AutoSize = true;
-            this.lblMargemDano.Location = new System.Drawing.Point(157, 122);
-            this.lblMargemDano.Name = "lblMargemDano";
-            this.lblMargemDano.Size = new System.Drawing.Size(13, 13);
-            this.lblMargemDano.TabIndex = 13;
-            this.lblMargemDano.Text = "0";
-            // 
-            // label27
-            // 
-            this.label27.AutoSize = true;
-            this.label27.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label27.Location = new System.Drawing.Point(12, 122);
-            this.label27.Name = "label27";
-            this.label27.Size = new System.Drawing.Size(86, 13);
-            this.label27.TabIndex = 12;
-            this.label27.Text = "Dano máximo:";
-            // 
-            // lblDuracaoMax
-            // 
-            this.lblDuracaoMax.AutoSize = true;
-            this.lblDuracaoMax.Location = new System.Drawing.Point(157, 94);
-            this.lblDuracaoMax.Name = "lblDuracaoMax";
-            this.lblDuracaoMax.Size = new System.Drawing.Size(13, 13);
-            this.lblDuracaoMax.TabIndex = 10;
-            this.lblDuracaoMax.Text = "0";
-            // 
-            // label14
-            // 
-            this.label14.AutoSize = true;
-            this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.Location = new System.Drawing.Point(12, 94);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(104, 13);
-            this.label14.TabIndex = 9;
-            this.label14.Text = "Duração máxima:";
-            // 
-            // label11
-            // 
-            this.label11.AutoSize = true;
-            this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.Location = new System.Drawing.Point(538, 66);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(317, 13);
-            this.label11.TabIndex = 8;
-            this.label11.Text = "Obs.: Apenas para efeitos de leitura temporal ou viagem no tempo";
-            // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(538, 10);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(266, 13);
-            this.label10.TabIndex = 7;
-            this.label10.Text = "Obs.: Nãio usar com efeitos de Perto, Míssil e Bloqueio";
-            // 
-            // lblAreaMax
-            // 
-            this.lblAreaMax.AutoSize = true;
-            this.lblAreaMax.Location = new System.Drawing.Point(157, 38);
-            this.lblAreaMax.Name = "lblAreaMax";
-            this.lblAreaMax.Size = new System.Drawing.Size(13, 13);
-            this.lblAreaMax.TabIndex = 6;
-            this.lblAreaMax.Text = "0";
-            // 
-            // lblDistanciaTemporalMax
-            // 
-            this.lblDistanciaTemporalMax.AutoSize = true;
-            this.lblDistanciaTemporalMax.Location = new System.Drawing.Point(157, 66);
-            this.lblDistanciaTemporalMax.Name = "lblDistanciaTemporalMax";
-            this.lblDistanciaTemporalMax.Size = new System.Drawing.Size(13, 13);
-            this.lblDistanciaTemporalMax.TabIndex = 5;
-            this.lblDistanciaTemporalMax.Text = "0";
-            // 
-            // lblDistanciaMax
-            // 
-            this.lblDistanciaMax.AutoSize = true;
-            this.lblDistanciaMax.Location = new System.Drawing.Point(157, 10);
-            this.lblDistanciaMax.Name = "lblDistanciaMax";
-            this.lblDistanciaMax.Size = new System.Drawing.Size(13, 13);
-            this.lblDistanciaMax.TabIndex = 4;
-            this.lblDistanciaMax.Text = "0";
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(12, 38);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(142, 13);
-            this.label9.TabIndex = 3;
-            this.label9.Text = "Área máxima (diametro):";
-            // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(12, 66);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(134, 13);
-            this.label8.TabIndex = 2;
-            this.label8.Text = "Dist. temporal máxima:";
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(12, 10);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(109, 13);
-            this.label7.TabIndex = 1;
-            this.label7.Text = "Distância máxima:";
+            this.label60.AutoSize = true;
+            this.label60.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label60.ForeColor = System.Drawing.Color.White;
+            this.label60.Location = new System.Drawing.Point(239, 8);
+            this.label60.Name = "label60";
+            this.label60.Size = new System.Drawing.Size(58, 13);
+            this.label60.TabIndex = 3;
+            this.label60.Text = "Atenção!";
             // 
             // label6
             // 
@@ -2019,7 +1749,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(956, 643);
+            this.ClientSize = new System.Drawing.Size(954, 632);
             this.Controls.Add(this.pnResultado);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.panel3);
@@ -2069,8 +1799,7 @@
             this.groupBox7.PerformLayout();
             this.tabPage2.ResumeLayout(false);
             this.tabPage2.PerformLayout();
-            this.panel4.ResumeLayout(false);
-            this.panel4.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvCaotica)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudMargem)).EndInit();
             this.pnResultado.ResumeLayout(false);
             this.pnResultado.PerformLayout();
@@ -2098,19 +1827,8 @@
         private System.Windows.Forms.TabPage tabPage1;
         private System.Windows.Forms.TabPage tabPage2;
         private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Panel panel4;
-        private System.Windows.Forms.Label lblAreaMax;
-        private System.Windows.Forms.Label lblDistanciaTemporalMax;
-        private System.Windows.Forms.Label lblDistanciaMax;
-        private System.Windows.Forms.Label label9;
-        private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.NumericUpDown nudMargem;
-        private System.Windows.Forms.Label label10;
-        private System.Windows.Forms.Label lblDuracaoMax;
-        private System.Windows.Forms.Label label14;
-        private System.Windows.Forms.Label label11;
         private System.Windows.Forms.GroupBox groupBox1;
         private System.Windows.Forms.Label lblRedDistancia;
         private System.Windows.Forms.CheckBox ckInfo;
@@ -2156,8 +1874,6 @@
         private System.Windows.Forms.Label label23;
         private System.Windows.Forms.Label lblEnDano;
         private System.Windows.Forms.Label lblRedDano;
-        private System.Windows.Forms.Label lblMargemDano;
-        private System.Windows.Forms.Label label27;
         private System.Windows.Forms.TabPage tabPage3;
         private System.Windows.Forms.GroupBox groupBox7;
         private System.Windows.Forms.Label label28;
@@ -2193,22 +1909,6 @@
         private System.Windows.Forms.ComboBox cbxConstituintes;
         private System.Windows.Forms.Label label37;
         private System.Windows.Forms.Label label36;
-        private System.Windows.Forms.Label lblMargemCura;
-        private System.Windows.Forms.Label label43;
-        private System.Windows.Forms.Label lblMargemAtributos;
-        private System.Windows.Forms.Label label45;
-        private System.Windows.Forms.Label lblMultiplosAlvos;
-        private System.Windows.Forms.Label label44;
-        private System.Windows.Forms.Label lblConstituintes;
-        private System.Windows.Forms.Label label48;
-        private System.Windows.Forms.Label lblPeso;
-        private System.Windows.Forms.Label label50;
-        private System.Windows.Forms.Label lblFamiliaridade;
-        private System.Windows.Forms.Label label52;
-        private System.Windows.Forms.Label label24;
-        private System.Windows.Forms.Label label41;
-        private System.Windows.Forms.Label label46;
-        private System.Windows.Forms.Label label42;
         private System.Windows.Forms.Label label47;
         private System.Windows.Forms.Label label49;
         private System.Windows.Forms.Label label56;
@@ -2238,5 +1938,8 @@
         private System.Windows.Forms.Label lblRedTO;
         private System.Windows.Forms.Label lblPFTO;
         private System.Windows.Forms.Panel panel6;
+        private System.Windows.Forms.Label label61;
+        private System.Windows.Forms.Label label60;
+        private System.Windows.Forms.DataGridView dgvCaotica;
     }
 }

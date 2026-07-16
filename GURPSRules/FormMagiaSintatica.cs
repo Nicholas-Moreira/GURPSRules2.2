@@ -11,173 +11,283 @@ namespace GURPSRules
 {
     public partial class FormMagiaSintatica : Form
     {
-        int _custoNome = 0, _custoVerbo = 0;
-        int _toNome = 0, _toVerbo = 0;
-
         public FormMagiaSintatica()
         {
             InitializeComponent();
 
+            ConfigurarDgvCaotica();
+            nudMargem_ValueChanged(null, null);
             cbxTempoOperacao.Text = "Tempo de Operação padrão";
         }
 
         private void nudMargem_ValueChanged(object sender, EventArgs e)
         {
-            if (nudMargem.Value == 0)
+            dgvCaotica.Rows.Clear();
+
+            int margem = Convert.ToInt32(nudMargem.Value);
+
+            string distanciaMax;
+            string distanciaTemporalMax;
+            string distanciaInformacao;
+            string areaMax;
+            string duracaoMax;
+            string margemDano;
+            string margemCura;
+            string margemAtributos;
+            string multiplosAlvos;
+            string constituintes;
+            string peso;
+            string familiaridade;
+
+            switch (margem)
             {
-                lblDistanciaMax.Text = "Apenas toque";
-                lblDistanciaTemporalMax.Text = "Alguns momentos";
-                lblAreaMax.Text = "2 m";
-                lblDuracaoMax.Text = "Momentâneo";
-                lblMargemDano.Text = "1d-2";
-                lblMargemCura.Text = "1d PV";
-                lblMargemAtributos.Text = "Até 5 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Apenas 1 alvo";
-                lblConstituintes.Text = "Apenas 1 constituinte ou elemento";
-                lblPeso.Text = "Até 5 kg";
-                lblFamiliaridade.Text = "Apenas alvo próximo o suficiente para ser tocado ou na linha de visão, ou com nome místico conhecido";
-            }
-            else if (nudMargem.Value == 1)
-            {
-                lblDistanciaMax.Text = "2 m";
-                lblDistanciaTemporalMax.Text = "10 minutos";
-                lblAreaMax.Text = "3 m";
-                lblDuracaoMax.Text = "10 minutos";
-                lblMargemDano.Text = "1d-1";
-                lblMargemCura.Text = "1d+1 PV";
-                lblMargemAtributos.Text = "Até 10 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Apenas 1 alvo";
-                lblConstituintes.Text = "Até 3 constituintes ou elementos";
-                lblPeso.Text = "Até 15 kg";
-                lblFamiliaridade.Text = "Membro próximo da família, ente querido, um objeto favorito ou algo com que o mago possua um forte vínculo místico";
-            }
-            else if (nudMargem.Value == 2)
-            {
-                lblDistanciaMax.Text = "5 m";
-                lblDistanciaTemporalMax.Text = "1 hora";
-                lblAreaMax.Text = "5 m";
-                lblDuracaoMax.Text = "1 hora";
-                lblMargemDano.Text = "1d";
-                lblMargemCura.Text = "1d+2 PV";
-                lblMargemAtributos.Text = "Até 20 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Até 2 ou 3 alvos";
-                lblConstituintes.Text = "Até 3 constituintes ou elementos";
-                lblPeso.Text = "Até 50kg";
-                lblFamiliaridade.Text = "Um amigo, uma posse qualquer, algo com um vínculo místico estabelecido";
-            }
-            else if (nudMargem.Value == 3)
-            {
-                lblDistanciaMax.Text = "10 m";
-                lblDistanciaTemporalMax.Text = "1 dia";
-                lblAreaMax.Text = "7 m";
-                lblDuracaoMax.Text = "12 horas";
-                lblMargemDano.Text = "2d-2";
-                lblMargemCura.Text = "2d PV";
-                lblMargemAtributos.Text = "Até 30 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Até 2 ou 3 alvos";
-                lblConstituintes.Text = "Até 5 constituintes ou elementos";
-                lblPeso.Text = "Até 150 kg";
-                lblFamiliaridade.Text = "Um amigo, uma posse qualquer, algo com um vínculo místico estabelecido";
-            }
-            else if (nudMargem.Value == 4)
-            {
-                lblDistanciaMax.Text = "20 m";
-                lblDistanciaTemporalMax.Text = "1 semana";
-                lblAreaMax.Text = "10 m";
-                lblDuracaoMax.Text = "1 dia";
-                lblMargemDano.Text = "2d";
-                lblMargemCura.Text = "2d+1 PV";
-                lblMargemAtributos.Text = "Até 40 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Até 4 ou 5 alvos";
-                lblConstituintes.Text = "Até 10 constituintes ou elementos";
-                lblPeso.Text = "Até 500 kg";
-                lblFamiliaridade.Text = "Lugar ou pessoa que o mago possa identificar com um nome único, ou que manuseou e estudou, ou que pode ver numa tevê ou holograma mágico";
-            }
-            else if (nudMargem.Value == 5)
-            {
-                lblDistanciaMax.Text = "50 m";
-                lblDistanciaTemporalMax.Text = "1 mês";
-                lblAreaMax.Text = "15 m";
-                lblDuracaoMax.Text = "1 semana";
-                lblMargemDano.Text = "3d-2";
-                lblMargemCura.Text = "2d+2 PV";
-                lblMargemAtributos.Text = "Até 50 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Até 4 ou 5 alvos";
-                lblConstituintes.Text = "Até 15 constituintes ou elementos";
-                lblPeso.Text = "Até 1,5 ton";
-                lblFamiliaridade.Text = "Lugar ou pessoa que o mago possa identificar com um nome único, ou que manuseou e estudou, ou que pode ver numa tevê ou holograma mágico";
-            }
-            else if (nudMargem.Value == 6)
-            {
-                lblDistanciaMax.Text = "100 m";
-                lblDistanciaTemporalMax.Text = "1 ano";
-                lblAreaMax.Text = "20 m";
-                lblDuracaoMax.Text = "2 semanas";
-                lblMargemDano.Text = "3d";
-                lblMargemCura.Text = "3d PV";
-                lblMargemAtributos.Text = "Até 60 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Até 6 ou 7 alvos";
-                lblConstituintes.Text = "Até 20 constituintes ou elementos";
-                lblPeso.Text = "Até 2,5 ton";
-                lblFamiliaridade.Text = "Um conhecido, ou algo que o mago segurou por alguns minutos na última semana";
-            }
-            else if (nudMargem.Value == 7)
-            {
-                lblDistanciaMax.Text = "200 m";
-                lblDistanciaTemporalMax.Text = "10 anos";
-                lblAreaMax.Text = "30 m";
-                lblDuracaoMax.Text = "1 mês";
-                lblMargemDano.Text = "4d-2";
-                lblMargemCura.Text = "3d+1 PV";
-                lblMargemAtributos.Text = "Até 70 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Até 6 ou 7 alvos";
-                lblConstituintes.Text = "Até 25 constituintes ou elementos";
-                lblPeso.Text = "Até 7,5 ton";
-                lblFamiliaridade.Text = "Um conhecido, ou algo que o mago segurou por alguns minutos na última semana";
-            }
-            else if (nudMargem.Value == 8)
-            {
-                lblDistanciaMax.Text = "500 m";
-                lblDistanciaTemporalMax.Text = "20 anos";
-                lblAreaMax.Text = "50 m";
-                lblDuracaoMax.Text = "3 meses";
-                lblMargemDano.Text = "4d";
-                lblMargemCura.Text = "3d+2 PV";
-                lblMargemAtributos.Text = "Até 80 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Até 8 a 10 alvos";
-                lblConstituintes.Text = "Até 30 constituintes ou elementos";
-                lblPeso.Text = "Até 25 ton";
-                lblFamiliaridade.Text = "Um conhecido, ou algo que o mago segurou por alguns minutos na última semana";
-            }
-            else if (nudMargem.Value == 9)
-            {
-                lblDistanciaMax.Text = "1 km";
-                lblDistanciaTemporalMax.Text = "100 anos";
-                lblAreaMax.Text = "70 m";
-                lblDuracaoMax.Text = "1 ano";
-                lblMargemDano.Text = "5d-2";
-                lblMargemCura.Text = "4d PV";
-                lblMargemAtributos.Text = "Até 90 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Até 8 a 10 alvos";
-                lblConstituintes.Text = "Até 35 constituintes ou elementos";
-                lblPeso.Text = "Até 75 ton";
-                lblFamiliaridade.Text = "Algo que se sabe estar no mesmo mundo que o mago";
-            }
-            else if (nudMargem.Value == 10)
-            {
-                lblDistanciaMax.Text = "2 km";
-                lblDistanciaTemporalMax.Text = "1000 anos";
-                lblAreaMax.Text = "100 m";
-                lblDuracaoMax.Text = "2 anos";
-                lblMargemDano.Text = "5d";
-                lblMargemCura.Text = "4d+1 PV";
-                lblMargemAtributos.Text = "Até 100 pontos em Atributos";
-                lblMultiplosAlvos.Text = "Até 11 a 14 alvos";
-                lblConstituintes.Text = "Até 40 constituintes ou elementos";
-                lblPeso.Text = "Até 230 ton";
-                lblFamiliaridade.Text = "Algo vagamente conhecido";
+                case 0:
+                    distanciaMax = "Apenas toque";
+                    distanciaTemporalMax = "Alguns momentos";
+                    areaMax = "2 m";
+                    duracaoMax = "Momentâneo";
+                    margemDano = "1d-2";
+                    margemCura = "1d PV";
+                    margemAtributos = "Até 5 pontos em Atributos";
+                    multiplosAlvos = "Apenas 1 alvo";
+                    constituintes = "Apenas 1 constituinte ou elemento";
+                    peso = "Até 5 kg";
+                    familiaridade = "Apenas alvo próximo o suficiente para ser tocado ou na linha de visão, ou com nome místico conhecido";
+                    distanciaInformacao = "Até 200 metros";
+                    break;
+
+                case 1:
+                    distanciaMax = "2 m";
+                    distanciaTemporalMax = "10 minutos";
+                    areaMax = "3 m";
+                    duracaoMax = "10 minutos";
+                    margemDano = "1d-1";
+                    margemCura = "1d+1 PV";
+                    margemAtributos = "Até 10 pontos em Atributos";
+                    multiplosAlvos = "Apenas 1 alvo";
+                    constituintes = "Até 3 constituintes ou elementos";
+                    peso = "Até 15 kg";
+                    familiaridade = "Membro próximo da família, ente querido, um objeto favorito ou algo com que o mago possua um forte vínculo místico";
+                    distanciaInformacao = "Até 750 metros";
+                    break;
+
+                case 2:
+                    distanciaMax = "5 m";
+                    distanciaTemporalMax = "1 hora";
+                    areaMax = "5 m";
+                    duracaoMax = "1 hora";
+                    margemDano = "1d";
+                    margemCura = "1d+2 PV";
+                    margemAtributos = "Até 20 pontos em Atributos";
+                    multiplosAlvos = "Até 2 ou 3 alvos";
+                    constituintes = "Até 3 constituintes ou elementos";
+                    peso = "Até 50 kg";
+                    familiaridade = "Um amigo, uma posse qualquer, algo com um vínculo místico estabelecido";
+                    distanciaInformacao = "Até 1,5 Km";
+                    break;
+
+                case 3:
+                    distanciaMax = "10 m";
+                    distanciaTemporalMax = "1 dia";
+                    areaMax = "7 m";
+                    duracaoMax = "12 horas";
+                    margemDano = "2d-2";
+                    margemCura = "2d PV";
+                    margemAtributos = "Até 30 pontos em Atributos";
+                    multiplosAlvos = "Até 2 ou 3 alvos";
+                    constituintes = "Até 5 constituintes ou elementos";
+                    peso = "Até 150 kg";
+                    familiaridade = "Um amigo, uma posse qualquer, algo com um vínculo místico estabelecido";
+                    distanciaInformacao = "Até 4,5 Km";
+                    break;
+
+                case 4:
+                    distanciaMax = "20 m";
+                    distanciaTemporalMax = "1 semana";
+                    areaMax = "10 m";
+                    duracaoMax = "1 dia";
+                    margemDano = "2d";
+                    margemCura = "2d+1 PV";
+                    margemAtributos = "Até 40 pontos em Atributos";
+                    multiplosAlvos = "Até 4 ou 5 alvos";
+                    constituintes = "Até 10 constituintes ou elementos";
+                    peso = "Até 500 kg";
+                    familiaridade = "Lugar ou pessoa que o mago possa identificar com um nome único, ou que manuseou e estudou, ou que pode ver numa tevê ou holograma mágico";
+                    distanciaInformacao = "Até 15 Km";
+                    break;
+
+                case 5:
+                    distanciaMax = "50 m";
+                    distanciaTemporalMax = "1 mês";
+                    areaMax = "15 m";
+                    duracaoMax = "1 semana";
+                    margemDano = "3d-2";
+                    margemCura = "2d+2 PV";
+                    margemAtributos = "Até 50 pontos em Atributos";
+                    multiplosAlvos = "Até 4 ou 5 alvos";
+                    constituintes = "Até 15 constituintes ou elementos";
+                    peso = "Até 1,5 ton";
+                    familiaridade = "Lugar ou pessoa que o mago possa identificar com um nome único, ou que manuseou e estudou, ou que pode ver numa tevê ou holograma mágico";
+                    distanciaInformacao = "Até 45 Km";
+                    break;
+
+                case 6:
+                    distanciaMax = "100 m";
+                    distanciaTemporalMax = "1 ano";
+                    areaMax = "20 m";
+                    duracaoMax = "2 semanas";
+                    margemDano = "3d";
+                    margemCura = "3d PV";
+                    margemAtributos = "Até 60 pontos em Atributos";
+                    multiplosAlvos = "Até 6 ou 7 alvos";
+                    constituintes = "Até 20 constituintes ou elementos";
+                    peso = "Até 2,5 ton";
+                    familiaridade = "Um conhecido, ou algo que o mago segurou por alguns minutos na última semana";
+                    distanciaInformacao = "Até 150 Km";
+                    break;
+
+                case 7:
+                    distanciaMax = "200 m";
+                    distanciaTemporalMax = "10 anos";
+                    areaMax = "30 m";
+                    duracaoMax = "1 mês";
+                    margemDano = "4d-2";
+                    margemCura = "3d+1 PV";
+                    margemAtributos = "Até 70 pontos em Atributos";
+                    multiplosAlvos = "Até 6 ou 7 alvos";
+                    constituintes = "Até 25 constituintes ou elementos";
+                    peso = "Até 7,5 ton";
+                    familiaridade = "Um conhecido, ou algo que o mago segurou por alguns minutos na última semana";
+                    distanciaInformacao = "Até 450 Km";
+                    break;
+
+                case 8:
+                    distanciaMax = "500 m";
+                    distanciaTemporalMax = "20 anos";
+                    areaMax = "50 m";
+                    duracaoMax = "3 meses";
+                    margemDano = "4d";
+                    margemCura = "3d+2 PV";
+                    margemAtributos = "Até 80 pontos em Atributos";
+                    multiplosAlvos = "Até 8 a 10 alvos";
+                    constituintes = "Até 30 constituintes ou elementos";
+                    peso = "Até 25 ton";
+                    familiaridade = "Um conhecido, ou algo que o mago segurou por alguns minutos na última semana";
+                    distanciaInformacao = "Até 1.500 Km";
+                    break;
+
+                case 9:
+                    distanciaMax = "1 km";
+                    distanciaTemporalMax = "100 anos";
+                    areaMax = "70 m";
+                    duracaoMax = "1 ano";
+                    margemDano = "5d-2";
+                    margemCura = "4d PV";
+                    margemAtributos = "Até 90 pontos em Atributos";
+                    multiplosAlvos = "Até 8 a 10 alvos";
+                    constituintes = "Até 35 constituintes ou elementos";
+                    peso = "Até 75 ton";
+                    familiaridade = "Algo que se sabe estar no mesmo mundo que o mago";
+                    distanciaInformacao = "Até 4.500 Km";
+                    break;
+
+                case 10:
+                    distanciaMax = "2 km";
+                    distanciaTemporalMax = "1.000 anos";
+                    areaMax = "100 m";
+                    duracaoMax = "2 anos";
+                    margemDano = "5d";
+                    margemCura = "4d+1 PV";
+                    margemAtributos = "Até 100 pontos em Atributos";
+                    multiplosAlvos = "Até 11 a 14 alvos";
+                    constituintes = "Até 40 constituintes ou elementos";
+                    peso = "Até 230 ton";
+                    familiaridade = "Algo vagamente conhecido";
+                    distanciaInformacao = "Qualquer lugar no planeta";
+                    break;
+
+                default:
+                    return;
             }
 
+            dgvCaotica.Rows.Add("Informação", distanciaInformacao, "Apenas para efeitos de Informação");
+            dgvCaotica.Rows.Add("Distância máxima", distanciaMax, "Não usar com efeitos de Perto, Míssil e Bloqueio");
+            dgvCaotica.Rows.Add("Distância temporal máxima", distanciaTemporalMax, "Efeitos de leitura temporal ou viagem no tempo");
+            dgvCaotica.Rows.Add("Área máxima", areaMax, "Não usar em efeitos de alvo único");
+            dgvCaotica.Rows.Add("Duração máxima", duracaoMax, "Não usar para efeitos instantâneos ou permanentes");
+            dgvCaotica.Rows.Add("Dano", margemDano, "Apenas para efeitos que causem dano");
+            dgvCaotica.Rows.Add("Cura", margemCura, "Apenas para efeito de cura");
+            dgvCaotica.Rows.Add("Atributos", margemAtributos, "Efeitos que modifiquem atributos, vantagens e desvantagens");
+            dgvCaotica.Rows.Add("Múltiplos alvos", multiplosAlvos, "Apenas para múltiplos alvos");
+            dgvCaotica.Rows.Add("Constituintes ou elementos", constituintes, "Efeitos mais complexos ou sutis, que criem, transformem, controlem ou detectem matéria ou energia");
+            dgvCaotica.Rows.Add("Peso", peso, "Efeitos telecinéticos, teleporte, transmutação de matéria, etc.");
+            dgvCaotica.Rows.Add("Familiaridade", familiaridade, "Para efeitos cujo alvo esteja fora da linha de visão");
+        }
+
+        private void ConfigurarDgvCaotica()
+        {
+            dgvCaotica.AutoGenerateColumns = false;
+            dgvCaotica.AllowUserToAddRows = false;
+            dgvCaotica.AllowUserToDeleteRows = false;
+            dgvCaotica.AllowUserToResizeRows = false;
+            dgvCaotica.ReadOnly = true;
+            dgvCaotica.RowHeadersVisible = false;
+            dgvCaotica.MultiSelect = false;
+            dgvCaotica.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+
+            dgvCaotica.DefaultCellStyle.WrapMode = DataGridViewTriState.True;
+            dgvCaotica.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
+
+            dgvCaotica.EnableHeadersVisualStyles = false;
+            dgvCaotica.ColumnHeadersDefaultCellStyle.BackColor = Color.DarkSlateBlue;
+            dgvCaotica.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+
+            // Não use Fill para o DataGridView inteiro.
+            dgvCaotica.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.None;
+
+            var colunaParametro = new DataGridViewTextBoxColumn
+            {
+                Name = "colParametro",
+                HeaderText = "Parâmetro",
+                AutoSizeMode = DataGridViewAutoSizeColumnMode.None,
+                Width = 145,
+                MinimumWidth = 145,
+                SortMode = DataGridViewColumnSortMode.NotSortable,
+                DefaultCellStyle = new DataGridViewCellStyle
+                {
+                    WrapMode = DataGridViewTriState.True
+                }
+            };
+
+            var colunaValor = new DataGridViewTextBoxColumn
+            {
+                Name = "colValor",
+                HeaderText = "Limite",
+                AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill,
+                FillWeight = 35,
+                SortMode = DataGridViewColumnSortMode.NotSortable,
+                DefaultCellStyle = new DataGridViewCellStyle
+                {
+                    WrapMode = DataGridViewTriState.True
+                }
+            };
+
+            var colunaObs = new DataGridViewTextBoxColumn
+            {
+                Name = "colObs",
+                HeaderText = "Observações",
+                AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill,
+                FillWeight = 65,
+                SortMode = DataGridViewColumnSortMode.NotSortable,
+                DefaultCellStyle = new DataGridViewCellStyle
+                {
+                    WrapMode = DataGridViewTriState.True
+                }
+            };
+
+            dgvCaotica.Columns.Add(colunaParametro);
+            dgvCaotica.Columns.Add(colunaValor);
+            dgvCaotica.Columns.Add(colunaObs);
         }
 
         private void nudDistancia_ValueChanged(object sender, EventArgs e)

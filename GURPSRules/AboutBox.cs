@@ -118,6 +118,12 @@ namespace GURPSRules
             richTextBox1.AppendText("- Corrigido o módulo de Tempo de Operação da Magia Sintática.\n");
             richTextBox1.AppendText("- Adicionada uma função extra no módulo de Combate de Longo Alcance que contabiliza os tiros acertados.\n");
             richTextBox1.AppendText("- Feitas pequenas correções nos módulos de Magia Cerimonial e Dano por Colisão.\n");
+            richTextBox1.AppendText("\n");
+            richTextBox1.AppendText("07/2026.\n");
+            richTextBox1.AppendText("- Magia Sintática melhorada; foi adicionado também o limite para Efeitos de Informação na magia caótica.\n");
+            richTextBox1.AppendText("- Criado o módulo para Combate Desarmado, dotado de várias opções e suas regras.\n");
+            richTextBox1.AppendText("- Criada uma tabela para Sucessos Decisivos, Falhas Críticas e Ferimentos Especiais no menu Combate.\n");
+            richTextBox1.AppendText("- Pequenas correções.\n");
 
             int index = richTextBox1.Find("10/2025");
 

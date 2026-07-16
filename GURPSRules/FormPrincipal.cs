@@ -572,12 +572,14 @@ namespace GURPSRules
                 pnEfeitosSonoros.Visible = false;
                 pnMusica.Visible = false;
                 btnOcultarSons.Text = "Mostrar Sons";
+                lblDescMilhas.Visible = true;
             }
             else
             {
                 pnEfeitosSonoros.Visible = true;
                 pnMusica.Visible = true;
                 btnOcultarSons.Text = "Ocultar Sons";
+                lblDescMilhas.Visible = false;
             }
         }
 
@@ -1215,6 +1217,12 @@ namespace GURPSRules
             FormCombateDesarmado2 form = new FormCombateDesarmado2();
             form.Owner = this;
             form.Show();
+        }
+
+        private void tabelasDeSucessosDecisivosFalhasCríticasEFerimentosEspeciaisToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FormFulminante form = new FormFulminante();
+            form.ShowDialog();
         }
 
         private void tbxMilhas_TextChanged(object sender, EventArgs e)

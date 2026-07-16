@@ -100,7 +100,7 @@
             this.labelVersion.Name = "labelVersion";
             this.labelVersion.Size = new System.Drawing.Size(602, 17);
             this.labelVersion.TabIndex = 0;
-            this.labelVersion.Text = "Versão 2.1";
+            this.labelVersion.Text = "Versão 2.2";
             this.labelVersion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // labelCopyright
@@ -112,7 +112,7 @@
             this.labelCopyright.Name = "labelCopyright";
             this.labelCopyright.Size = new System.Drawing.Size(602, 17);
             this.labelCopyright.TabIndex = 21;
-            this.labelCopyright.Text = "Copyright 2013-2025 by Nikkolaus Doom (nikkolaus@gmail.com)";
+            this.labelCopyright.Text = "Copyright 2013-2026 by Nikkolaus Doom (nikkolaus@gmail.com)";
             this.labelCopyright.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // labelCompanyName
